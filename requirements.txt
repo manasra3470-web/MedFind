@@ -1,0 +1,7 @@
+Flask
+Pillow
+Werkzeug
+pytesseract
+python-dotenv
+PyMuPDF<2
+vercel-blob
